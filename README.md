@@ -216,12 +216,7 @@ Once the backend is running, visit:
 | DELETE | `/api/documents/{id}` | Delete a document |
 | POST | `/api/chat` | RAG chat query |
 | GET | `/api/chat/history` | Get chat history |
-| POST | `/api/summaries/generate` | Generate summary |
-| POST | `/api/quizzes/generate` | Generate quiz |
-| POST | `/api/quizzes/submit` | Submit quiz answers |
-| GET | `/api/quizzes/history` | Quiz history |
-| POST | `/api/puzzles/generate` | Generate puzzles/flashcards |
-| GET | `/api/progress` | Learning progress stats |
+| POST | `/api/summaries/generate` | Generate summary 
 
 ---
 
